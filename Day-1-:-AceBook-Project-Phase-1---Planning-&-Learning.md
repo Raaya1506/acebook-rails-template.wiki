@@ -9,6 +9,8 @@ We realised that some of our plans were ambitious and knew we needed to sort the
 
 By the time the plans were finished, we realised that the day had almost come to an end and we decided to dedicate the rest of the time to learning Rails.
 
+During the retro, we agreed that since sprints are every 2 days, we should at least have a login page done by the end of the next day.
+
 **Team Runtime TError Plan**
 
 Objectives
