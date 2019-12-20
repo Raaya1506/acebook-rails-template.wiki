@@ -4,7 +4,7 @@ Project Acebook
 **Project Step and initial installation:**
 ***
 
-1. We started with forking the below repository on our github account and thne cloning it to our local repositories
+1. We started with forking the below repository on our github account and then cloning it to our local repositories
 
 https://github.com/makersacademy/acebook-rails-template
 
