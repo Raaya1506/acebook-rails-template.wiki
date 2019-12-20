@@ -19,3 +19,8 @@ https://github.com/makersacademy/acebook-rails-template
 command for generating a scaffold: rails generate scaffold modelname
 
 Scaffolding automatically creates methods to list, show, delete and create data etc. It will generate the code in the controller and the views. When you run the rails server the page will have functionalities to add, delete, edit etc the entries and when you add a new entry or delete an existing one it will automatically update the db tables.
+
+4. Run rails db:migrate 
+   the above command will run the migration file, make the changes to our database, and update our schema.
+   then run >> rails server
+5. Then we played around with the design of the page and added and deleted few things in the views folder to update the design of the page as per our liking.
