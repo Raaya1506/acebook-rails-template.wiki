@@ -15,3 +15,7 @@ https://github.com/makersacademy/acebook-rails-template
 > bundle exec rspec # Run the tests to ensure it works
 > bin/rails server # Start the server at localhost:3000
 
+3. Because we were short on time so we wanted a starting point to jump start our development process and therefore we decided use rails' "Scaffold Functionality" to generate a starting point for our project. With the scaffold action, Rails generates all the code it needs dynamically. By running scaffold as a script, we can get all the code written to disk, where we can investigate it and then start tailoring it to our requirements.
+command for generating a scaffold: rails generate scaffold modelname
+
+Scaffolding automatically creates methods to list, show, delete and create data etc. It will generate the code in the controller and the views. When you run the rails server the page will have functionalities to add, delete, edit etc the entries and when you add a new entry or delete an existing one it will automatically update the db tables.
